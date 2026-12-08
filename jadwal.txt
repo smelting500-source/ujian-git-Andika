@@ -1,0 +1,16 @@
+# JADWAL PELAJARAN
+
+## Informasi Siswa
+- **Nama:** Andika
+- **Kelas:** [Isi Kelas]
+- **Tahun Pelajaran:** 2026/2027
+
+## Jadwal Pelajaran
+
+| Hari | Mata Pelajaran | Jam |
+|---|---|---|
+| Senin | Matematika | 07.00 - 08.30 |
+| Selasa | Bahasa Indonesia | 08.00 - 09.30 |
+| Rabu | Informatika | 09.00 - 10.30 |
+| Kamis | Bahasa Inggris | 07.00 - 08.30 |
+| Jumat | IPA | 08.00 - 09.30 |
